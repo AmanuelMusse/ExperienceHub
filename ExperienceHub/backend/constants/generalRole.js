@@ -1,0 +1,5 @@
+module.exports.GENERALROLES = {
+  ADMIN: 'ADMIN',
+  SUPERADMIN: 'SUPERADMIN',
+  USER: 'USER'
+}
